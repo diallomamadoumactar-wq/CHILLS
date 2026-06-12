@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Constellation Narrative CHILLS · PAMOJA Bénin 2026</title>
+  <meta name="description" content="Architecture narrative interactive de la série CHILLS : avoir 20 ans au Bénin, 6 thèmes, 6 valeurs, 60 récits. PAMOJA / RAES.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-brand" href="#top"><span class="brand-kicker">PAMOJA / RAES</span> Constellation CHILLS <span class="brand-version">V3</span></a>
+    <div class="nav-links">
+      <a href="#constellation">Constellation</a>
+      <a href="#matrice">Matrice</a>
+      <a href="#recits">Les 60 récits</a>
+      <a href="#personnages">Personnages</a>
+      <a href="#boussole">Boussole</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <p class="hero-kicker">Architecture narrative · Série CHILLS · Bénin 2026</p>
+  <h1 class="hero-question" id="hero-question"></h1>
+  <div class="hero-dots" aria-hidden="true" id="hero-dots"></div>
+  <p class="hero-sub">Cette question est l'ADN de la série. Six thèmes la déclinent, chaque thème porte une valeur,
+     et chacune de ces valeurs est aussi celle de PAMOJA. Autour de la fiction, soixante récits satellites
+     transportent ces valeurs vers cinq audiences, chacune par sa propre porte d'entrée.</p>
+  <div class="hero-stats">
+    <div class="stat"><span class="stat-n">6</span><span class="stat-l">thèmes</span></div>
+    <div class="stat"><span class="stat-n">6</span><span class="stat-l">valeurs</span></div>
+    <div class="stat"><span class="stat-n">6</span><span class="stat-l">personnages</span></div>
+    <div class="stat"><span class="stat-n">60</span><span class="stat-l">récits</span></div>
+    <div class="stat"><span class="stat-n">5</span><span class="stat-l">audiences</span></div>
+  </div>
+  <blockquote class="hero-insight">
+    <span class="insight-label">L'insight central</span>
+    <p id="hero-insight-text"></p>
+  </blockquote>
+</header>
+
+<main>
+
+  <section class="section" id="constellation">
+    <div class="section-head">
+      <h2>La constellation</h2>
+      <p class="section-sub">La fiction au centre, six thèmes en orbite, dix récits par thème.
+         Survoler pour explorer, cliquer pour ouvrir le détail.</p>
+    </div>
+    <div class="graph-wrap">
+      <div class="graph-area">
+        <svg id="graph"></svg>
+        <button class="btn-recenter" id="btn-recenter">↻ Recentrer</button>
+        <div class="legend">
+          <span class="legend-title">Légende</span>
+          <span class="legend-item"><i class="dot dot-center"></i> CHILLS, la série</span>
+          <span class="legend-item"><i class="dot dot-char"></i> Personnages (6)</span>
+          <span class="legend-item"><i class="dot dot-theme"></i> Thèmes culturels (6)</span>
+          <span class="legend-item"><i class="dot dot-recit"></i> Récits satellites (60)</span>
+        </div>
+      </div>
+      <aside class="panel" id="panel">
+        <p class="panel-empty">Cliquez sur un nœud de la constellation pour afficher son détail :
+           un thème, un personnage ou l'un des 60 récits.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="matrice">
+    <div class="section-head">
+      <h2>La matrice des portes d'entrée</h2>
+      <p class="section-sub">Par quelle porte fait-on entrer chaque audience dans l'univers CHILLS ?
+         Sélectionnez une audience pour voir son chemin recommandé.</p>
+    </div>
+    <div class="aud-selector" id="aud-selector"></div>
+    <div class="doors" id="doors"></div>
+    <div class="aud-detail" id="aud-detail"></div>
+    <blockquote class="principle"><p id="matrix-principle"></p></blockquote>
+  </section>
+
+  <section class="section" id="recits">
+    <div class="section-head">
+      <h2>Les 60 récits satellites</h2>
+      <p class="section-sub">Chaque récit est une unité produisable indépendamment. Filtrez par thème,
+         audience ou arc de transformation pour composer une vague de contenus.</p>
+    </div>
+    <div class="arcs-row" id="arcs-row"></div>
+    <div class="filters">
+      <div class="filter-group" id="filter-theme"></div>
+      <div class="filter-group" id="filter-audience"></div>
+      <div class="filter-group" id="filter-arc"></div>
+    </div>
+    <p class="recit-count" id="recit-count"></p>
+    <div class="recit-grid" id="recit-grid"></div>
+  </section>
+
+  <section class="section section-alt" id="personnages">
+    <div class="section-head">
+      <h2>Les personnages, portes d'entrée vers les thèmes</h2>
+      <p class="section-sub">On ne s'identifie pas à un thème, on s'identifie à quelqu'un.
+         Chaque personnage traverse deux thèmes, chaque thème est porté par plusieurs personnages.</p>
+    </div>
+    <div class="char-grid" id="char-grid"></div>
+  </section>
+
+  <section class="section" id="boussole">
+    <div class="section-head">
+      <h2>La boussole de validation</h2>
+      <p class="section-sub">Avant de valider la production d'un récit, deux questions.
+         Si l'une des réponses est non, le récit est hors-sujet, quelle que soit sa qualité narrative.</p>
+    </div>
+    <div class="boussole-grid" id="boussole-grid"></div>
+    <blockquote class="principle principle-violet"><p id="principe-text"></p></blockquote>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>PAMOJA Bénin 2026 · ONG RAES · Constellation Narrative CHILLS · Version 3 · Juin 2026</p>
+  <p class="footer-note">Document de travail à destination des partenaires éditoriaux. Le calendrier éditorial
+     et les briefs de production par format font l'objet de livrables complémentaires.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
